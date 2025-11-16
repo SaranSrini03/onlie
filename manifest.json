@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "AI Browser Assistant",
+  "version": "1.0",
+
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "sidebar_action": {
+    "default_title": "AI Assistant",
+    "default_panel": "sidebar.html"
+  }
+}
